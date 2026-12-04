@@ -1,0 +1,37 @@
+TASK 2 - UFW FIREWALL CONFIGURATION
+Sat Dec  5 12:29:38 AM IST 2026
+
+=== UFW VERSION ===
+ufw 0.36.2
+Copyright 2008-2023 Canonical Ltd.
+
+=== FINAL FIREWALL STATUS ===
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                  
+22/tcp (v6)                ALLOW IN    Anywhere (v6)             
+
+
+=== NUMBERED FIREWALL RULES ===
+Status: active
+
+     To                         Action      From
+     --                         ------      ----
+[ 1] 22/tcp                     ALLOW IN    Anywhere                  
+[ 2] 22/tcp (v6)                ALLOW IN    Anywhere (v6)             
+
+
+=== NETWORK INTERFACES ===
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s3           UP             10.0.2.15/24 fd17:625c:f037:2:a00:27ff:fe52:b7ce/64 fe80::a00:27ff:fe52:b7ce/64 
+enp0s8           UP             192.168.56.101/24 fe80::88f9:6a26:33fd:96fb/64 
+br-01a73ba15bb3  DOWN           172.18.0.1/16 
+docker0          DOWN           172.17.0.1/16 
+
+=== TEST SERVER STATUS ===
+Port 8080 is not listening.
